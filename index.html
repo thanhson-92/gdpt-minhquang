@@ -2049,7 +2049,7 @@
                         const idx = this.essaySkillsList.findIndex(e => e.id === this.essayForm.id);
                         if (idx !== -1) this.essaySkillsList[idx] = { ...this.essayForm };
                     } else {
-                        this.essaySkillsList.push({ ...this.essayForm });
+                        this.essaySkillsList.unshift({ ...this.essayForm });
                     }
                     firebase.database().ref('gamesData/essaySkillsList').set(this.essaySkillsList);
                     this.showEssaySkillModal = false;
